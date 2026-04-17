@@ -37,6 +37,5 @@ Gangið úr skugga að þið eruð með fyrrnefnd forritunarsöfn
 mvn javafx:run
 ```
 
-E�a í IntelliJ: opnið Maven panel hægra megin, farið í Plugins og tvísmellið á javafx:run.
+í IntelliJ: opnið Maven panel hægra megin, farið í Plugins og tvísmellið á javafx:run.
 
-Ef villa kemur upp, prófið að eyða target möppunni og reyna aftur.
